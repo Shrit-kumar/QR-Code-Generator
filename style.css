@@ -1,0 +1,146 @@
+                                        /*original code is here*/
+
+         /*   *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: cursive;
+}
+body{
+    height: 100vh;                   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #00C9FF, #92FE9D);
+}
+.container{
+    width: 400px;
+    background: rgba(242, 246, 28, 0.929);
+    padding: 25px 35px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.5);
+}
+.container p{
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+.container input{
+    width: 100%;
+    height: 50px;
+    border: 1px solid rgb(228, 223, 223);
+    outline: none;
+    border-radius: 10px;
+    box-shadow: 30px 4px 5px rgpa(0,0,0,0.1) inset;
+    margin-bottom: 30px;
+}
+.btn{
+    width: 100%;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: rgb(218, 54, 136);
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+    margin: 20px 0;
+}
+#img-box{
+    width: 200px;
+    border-radius: 10px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 1s;
+}
+#img-box img{
+    width: 100%;
+    padding: 10px;
+}
+#img-box.show-img{
+    max-height: 300px;
+    margin: 10px auto;
+    border: 1px solid rgb(201, 199, 199);
+}                            
+*/
+
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Spantaran;
+}
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(45deg, #00C9FF, #92FE9D, #FF416C);
+    animation: gradientFlow 10s ease infinite;
+    background-size: 200% 200%;
+}
+@keyframes gradientFlow {
+    0% { background-position: 0% 0%; }
+    50% { background-position: 100% 100%; }
+    100% { background-position: 0% 0%; }
+}
+.container {
+    width: 400px;
+    background: rgba(242, 246, 28, 0.929);
+    padding: 25px 35px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.5);
+}
+.container p {
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+.container input {
+    width: 100%;
+    height: 50px;
+    border: 1px solid rgb(228, 223, 223);
+    outline: none;
+    border-radius: 10px;
+    box-shadow: 30px 4px 5px rgba(0, 0, 0, 0.1) inset;
+    margin-bottom: 30px;
+}
+.btn {
+    width: 100%;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: black;
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+    margin: 20px 0;
+}
+#img-box {
+    width: 200px;
+    border-radius: 10px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 1s;
+}
+#img-box img {
+    width: 100%;
+    padding: 10px;
+}
+#img-box.show-img {
+    max-height: 300px;
+    margin: 10px auto;
+    border: 1px solid rgb(201, 199, 199);   
+}
+
